@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Table & Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="table-title">Студент Бағалары</h1>
+  <table>
+    <tr>
+      <th>Аты-жөні</th>
+      <th>Пән</th>
+      <th>Баға</th>
+    </tr>
+    <tr>
+      <td>Айгерім</td>
+      <td>Математика</td>
+      <td>95</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Нұрай</td>
+      <td>Информатика</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>Әлібек</td>
+      <td>Физика</td>
+      <td>85</td>
+    </tr>
+  </table>
+
+  <h2>Кері байланыс формасы</h2>
+  <form>
+    <label>Атыңыз: <input type="text" name="name"></label><br>
+    <label>Email: <input type="email" name="email"></label><br>
+    <label>Рөліңіз:
+      <select name="role">
+        <option>Студент</option>
+        <option>Оқытушы</option>
+        <option>Басқа</option>
+      </select>
+    </label><br>
+    <label>Келісесіз бе?
+      <input type="radio" name="agree" value="yes"> Иә
+      <input type="radio" name="agree" value="no"> Жоқ
+    </label><br>
+    <label>Пікіріңіз:</label><br>
+    <textarea name="comment"></textarea><br>
+    <button type="submit">Жіберу</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,144 @@
+style.css
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #34495e;
+  overflow: hidden;
+}
+
+nav ul li {
+  float: left;
+}
+
+nav ul li a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background: #1abc9c;
+}
+
+.container {
+  overflow: hidden;
+  padding: 20px;
+}
+
+.sidebar {
+  float: left;
+  width: 25%;
+  background: #ecf0f1;
+  padding: 15px;
+}
+
+.content {
+  float: right;
+  width: 70%;
+  background: #fff;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  clear: both;
+}
+
+/* Tribute Page */
+.content img {
+  max-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px gray;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #1abc9c;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #16a085;
+}
+
+/* Table */
+table {
+  width: 80%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #1abc9c;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.highlight-row {
+  background: #ffeaa7;
+}
+
+/* Form */
+form {
+  width: 50%;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #1abc9c;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #16a085;
+}
